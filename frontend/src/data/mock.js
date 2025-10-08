@@ -11,98 +11,40 @@ export const personalInfo = {
 };
 
 export const aboutInfo = {
-  description: "Men UI/UX dizaýnynda 5+ ýyl tejribesi bolan hünärmen. Ulanyjy tejribesini ösdürmäge we sanly önümleriň täsirli bolmagyna ünsi jemleýärin. Häzirki zaman tehnologiýalary we kreatiw çözgütler arkaly müşderileriň maksatlaryna ýetmäge kömek edýärin.",
-  skills: [
-    { name: "UI/UX Dizaýn", level: 95 },
-    { name: "Frontend Döredijiliği", level: 88 },
-    { name: "Prototip döretmek", level: 92 },
-    { name: "Ulanyjy Barlaglary", level: 85 },
-    { name: "Grafiki Dizaýn", level: 90 },
-    { name: "Animasiýa", level: 87 }
-  ],
-  experience: [
-    {
-      title: "Baş UI/UX Dizaýner",
-      company: "TechnoSoft Solutions",
-      period: "2022 - Häzir",
-      description: "Web we mobil programmalary üçin ulanyjy interfeýslerini dizaýn edýärin"
-    },
-    {
-      title: "Frontend Döredijisi",
-      company: "Digital Agency TM",
-      period: "2020 - 2022",
-      description: "React we Vue.js arkaly interaktiw web sahypalaryny döredýärin"
-    }
-  ]
+  description: "Men UI/UX dizaýnynda we frontend döredijiligiinde hünärmen. Ulanyjy tejribesini ösdürmäge we sanly önümleriň täsirli bolmagyna ünsi jemleýärin. Häzirki zaman tehnologiýalary we kreatiw çözgütler arkaly müşderileriň maksatlaryna ýetmäge kömek edýärin.",
+  shortBio: "Sanly dizaýn we frontend tehnologiýalary boýunça 5+ ýyl tejribesi bar. Ulanyjy merkezli çemeleşme we häzirki zaman web standartlary arkaly işleýärin."
 };
 
-export const projects = [
+export const technologies = [
   {
-    id: 1,
-    title: "E-commerce Platformasy",
-    description: "Häzirki zaman onlaýn söwda platformasy üçin doly UI/UX dizaýny",
-    category: "Web Dizaýn",
-    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop",
-    technologies: ["React", "Figma", "Adobe XD"],
-    year: "2024",
-    details: "Bu taslama modern e-commerce platformasy üçin doly ulanyjy tejribesini ösdürmäge gönükdirilen. Ulanyjy barlaglaryndan başlap, prototip döretmäge çenli ähli prosesleri öz içine alýar."
+    category: "Dizaýn Gurallary",
+    description: "Häzirki zaman dizaýn gurallaryny ulanmak",
+    items: [
+      { name: "Figma", description: "Interaktiw prototipleri we UI dizaýny", color: "from-purple-500 to-pink-500" },
+      { name: "Adobe XD", description: "UX barlaglary we wireframe-ler", color: "from-blue-500 to-purple-500" },
+      { name: "Sketch", description: "Vector dizaýny we simwol ulgamy", color: "from-orange-500 to-red-500" },
+      { name: "Principle", description: "Animasiýa we interaksiýa dizaýny", color: "from-green-500 to-blue-500" }
+    ]
   },
   {
-    id: 2,
-    title: "Mobil Banking Programmasy",
-    description: "Türkmenistanyň bank sektory üçin howpsuz mobil programma",
-    category: "Mobil Dizaýn",
-    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=600&fit=crop",
-    technologies: ["Figma", "Principle", "InVision"],
-    year: "2024",
-    details: "Howpsuzlygy we ulanyjy dostlygy öňde tutup, mobil bank programmasy üçin doly UI/UX çözgütleri döretdim."
+    category: "Frontend Tehnologiýalary",
+    description: "Web önümleri üçin häzirki zaman çözgütler",
+    items: [
+      { name: "React", description: "Interaktiw ulanyjy interfeýsleri", color: "from-cyan-500 to-blue-500" },
+      { name: "Vue.js", description: "Çeýe we güýçli frontend framework", color: "from-emerald-500 to-green-500" },
+      { name: "TypeScript", description: "Typelenen JavaScript we howpsuzlyk", color: "from-blue-600 to-indigo-600" },
+      { name: "Tailwind CSS", description: "Utility-first CSS framework", color: "from-teal-500 to-cyan-500" }
+    ]
   },
   {
-    id: 3,
-    title: "Korporatiw Dashboard",
-    description: "Maglumat analitikasy üçin interaktiw dashboard dizaýny",
-    category: "Dashboard",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
-    technologies: ["React", "D3.js", "Figma"],
-    year: "2023",
-    details: "Korporatiw müşderiler üçin çylşyrymly maglumatlary aň-düşnükli görnüşde hödürleýän dashboard."
-  },
-  {
-    id: 4,
-    title: "Bilim Platformasy",
-    description: "Onlaýn okuw platformasy üçin täze ulanyjy interfeýsi",
-    category: "Bilim",
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop",
-    technologies: ["Vue.js", "Sketch", "Framer"],
-    year: "2023",
-    details: "Okuwçylar we mugallymlar üçin optimizasiýa edilen onlaýn bilim platformasy."
-  }
-];
-
-export const testimonials = [
-  {
-    id: 1,
-    name: "Merdan Gurbanov",
-    position: "Taslama dolandyryjysy",
-    company: "TechnoSoft Solutions",
-    content: "Arslanyň işi ajaýyp. Ol diňe bir özüniň hünär ussatlygyny görkezman, eýsem müşderileriň isleglerini hem doly kanagatlandyrýar.",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
-  },
-  {
-    id: 2,
-    name: "Ayşa Nazarowa",
-    position: "Önüm dolandyryjysy",
-    company: "Digital Agency TM",
-    content: "Arslan bilen işleşmek hakykatdan hem oňat tejribe boldy. Onuň dizaýn çözgütleri hemişe döwrebap we täsirli bolýar.",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face"
-  },
-  {
-    id: 3,
-    name: "Batyr Orazow",
-    position: "Ýolbaşçy",
-    company: "StartUp Hub TM",
-    content: "Arslanyň dizaýn ussatlygyndan peýdalanmak bizim taslamamyzy täze derejä çykardy. Oly maslahat berýäris!",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face"
+    category: "Animasiýa we Interaksiýa",
+    description: "Özgänç ulanyjy tejribesi üçin",
+    items: [
+      { name: "Framer Motion", description: "React üçin animasiýa kitaphanasy", color: "from-violet-500 to-purple-500" },
+      { name: "GSAP", description: "Ýokary öndürijilikli animasiýalar", color: "from-yellow-500 to-orange-500" },
+      { name: "Lottie", description: "Vector animasiýalary web üçin", color: "from-pink-500 to-rose-500" },
+      { name: "Three.js", description: "3D grafika we WebGL", color: "from-indigo-500 to-purple-500" }
+    ]
   }
 ];
 
@@ -118,14 +60,37 @@ export const services = [
     icon: "Layers"
   },
   {
-    title: "Ulanyjy Barlaglary",
-    description: "Ulanyjy alyş-çalşyny öwrenmek we derňemek",
-    icon: "Users"
-  },
-  {
     title: "Frontend Döredijiliği",
     description: "Häzirki zaman web tehnologiýalary arkaly sahypa döretmek",
     icon: "Code"
+  },
+  {
+    title: "Web Animasiýalary",
+    description: "Özgänç animasiýalar we interaktiw elementler",
+    icon: "Zap"
+  }
+];
+
+export const designPrinciples = [
+  {
+    title: "Ulanyjy Merkezli Dizaýn",
+    description: "Hemme dizaýn kararlar ulanyjynyň isleglerine esaslanýar. Ulanyjy barlaglaryny geçirip, olaryň hakyky problemlerini çözmäge gönükdirilýär.",
+    icon: "Users"
+  },
+  {
+    title: "Minimalizm we Aýdyňlyk", 
+    description: "Az element bilen köp täsir. Her element öz ornuny bilmeli we umumy maksada hyzmat etmeli.",
+    icon: "Minimize"
+  },
+  {
+    title: "Jogapkär Dizaýn",
+    description: "Ähli enjamlar üçin optimizasiýa. Mobil-ileri çemeleşme arkaly ähli ekranlarda ajaýyp tejribe.",
+    icon: "Smartphone"
+  },
+  {
+    title: "Elýeterlilik",
+    description: "Hemme adam üçin açyk dizaýn. WCAG standartlaryna laýyklyk we ähli ulanyjylar üçin ýeňil ulanma.",
+    icon: "Eye"
   }
 ];
 

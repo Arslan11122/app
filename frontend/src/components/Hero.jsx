@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ChevronDown, Download, Mail } from 'lucide-react';
+import { ChevronDown, Mail, Code } from 'lucide-react';
 import { Button } from './ui/button';
 import { personalInfo } from '../data/mock';
 
@@ -103,11 +103,11 @@ const Hero = () => {
           {/* CTA Buttons */}
           <div className={`flex flex-col sm:flex-row gap-4 justify-center items-center transform transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`} style={{ animationDelay: '1200ms' }}>
             <Button 
-              onClick={() => document.querySelector('#portfolio').scrollIntoView({ behavior: 'smooth' })}
+              onClick={() => document.querySelector('#technologies').scrollIntoView({ behavior: 'smooth' })}
               className="bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white border-none rounded-full px-8 py-3 text-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25"
             >
-              <Download className="mr-2" size={20} />
-              Portfeliýony görmek
+              <Code className="mr-2" size={20} />
+              Tehnologiýalarym
             </Button>
             <Button 
               onClick={() => document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })}

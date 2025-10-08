@@ -1,12 +1,10 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { aboutInfo } from '../data/mock';
-import { Code, Palette, Users, Zap } from 'lucide-react';
+import { aboutInfo, designPrinciples } from '../data/mock';
+import { Users, Minimize, Smartphone, Eye } from 'lucide-react';
 
 const About = () => {
   const [isVisible, setIsVisible] = useState(false);
-  const [skillsVisible, setSkillsVisible] = useState(false);
   const sectionRef = useRef();
-  const skillsRef = useRef();
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -18,31 +16,18 @@ const About = () => {
       { threshold: 0.3 }
     );
 
-    const skillsObserver = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setSkillsVisible(true);
-        }
-      },
-      { threshold: 0.5 }
-    );
-
     if (sectionRef.current) observer.observe(sectionRef.current);
-    if (skillsRef.current) skillsObserver.observe(skillsRef.current);
 
     return () => {
       observer.disconnect();
-      skillsObserver.disconnect();
     };
   }, []);
 
   const iconMap = {
-    'UI/UX Dizaýn': Palette,
-    'Frontend Döredijiliği': Code,
-    'Prototip döretmek': Zap,
-    'Ulanyjy Barlaglary': Users,
-    'Grafiki Dizaýn': Palette,
-    'Animasiýa': Zap
+    'Users': Users,
+    'Minimize': Minimize,
+    'Smartphone': Smartphone,
+    'Eye': Eye
   };
 
   return (
@@ -59,7 +44,7 @@ const About = () => {
             <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full"></div>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             {/* Left Column - About Text */}
             <div className={`transform transition-all duration-700 ${isVisible ? 'translate-x-0 opacity-100' : '-translate-x-10 opacity-0'}`} style={{ animationDelay: '200ms' }}>
               <div className="space-y-6">
@@ -68,16 +53,8 @@ const About = () => {
                 </p>
                 
                 <div className="bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-2xl p-6">
-                  <h3 className="text-xl font-semibold text-white mb-4">Tejribe</h3>
-                  <div className="space-y-4">
-                    {aboutInfo.experience.map((exp, index) => (
-                      <div key={index} className="border-l-2 border-blue-500 pl-4">
-                        <h4 className="text-lg font-medium text-white">{exp.title}</h4>
-                        <p className="text-blue-400 text-sm">{exp.company} • {exp.period}</p>
-                        <p className="text-slate-400 text-sm mt-1">{exp.description}</p>
-                      </div>
-                    ))}
-                  </div>
+                  <h3 className="text-xl font-semibold text-white mb-4">Gysgaça maglumat</h3>
+                  <p className="text-slate-300">{aboutInfo.shortBio}</p>
                 </div>
 
                 <div className="text-sm text-slate-500 italic bg-slate-800/30 p-4 rounded-lg border border-slate-700">
@@ -86,34 +63,31 @@ const About = () => {
               </div>
             </div>
 
-            {/* Right Column - Skills */}
+            {/* Right Column - Design Principles */}
             <div className={`transform transition-all duration-700 ${isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'}`} style={{ animationDelay: '400ms' }}>
-              <div ref={skillsRef} className="space-y-6">
-                <h3 className="text-2xl font-semibold text-white mb-6">Hünär Ukyplary</h3>
+              <div className="space-y-6">
+                <h3 className="text-2xl font-semibold text-white mb-6">Dizaýn Ýörelgelerim</h3>
                 
                 <div className="space-y-4">
-                  {aboutInfo.skills.map((skill, index) => {
-                    const IconComponent = iconMap[skill.name] || Code;
+                  {designPrinciples.map((principle, index) => {
+                    const IconComponent = iconMap[principle.icon] || Users;
                     return (
-                      <div key={skill.name} className="group">
-                        <div className="flex items-center justify-between mb-2">
-                          <div className="flex items-center space-x-3">
-                            <div className="p-2 bg-gradient-to-r from-blue-500/20 to-purple-500/20 rounded-lg border border-blue-500/30">
-                              <IconComponent className="text-blue-400" size={20} />
+                      <div key={principle.title} className="group">
+                        <div className={`bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-2xl p-4 transition-all duration-500 hover:border-blue-500/50 hover:shadow-lg hover:shadow-blue-500/10 transform ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}
+                             style={{ animationDelay: `${index * 100 + 600}ms` }}>
+                          <div className="flex items-start space-x-4">
+                            <div className="p-3 bg-gradient-to-r from-blue-500/20 to-purple-500/20 rounded-lg border border-blue-500/30 group-hover:border-blue-500/60 transition-all duration-300">
+                              <IconComponent className="text-blue-400 group-hover:text-blue-300" size={24} />
                             </div>
-                            <span className="text-white font-medium">{skill.name}</span>
+                            <div className="flex-1">
+                              <h4 className="text-lg font-medium text-white mb-2 group-hover:text-blue-400 transition-colors duration-300">
+                                {principle.title}
+                              </h4>
+                              <p className="text-slate-300 text-sm leading-relaxed">
+                                {principle.description}
+                              </p>
+                            </div>
                           </div>
-                          <span className="text-blue-400 font-medium">{skill.level}%</span>
-                        </div>
-                        <div className="relative h-3 bg-slate-700 rounded-full overflow-hidden">
-                          <div 
-                            className="absolute top-0 left-0 h-full bg-gradient-to-r from-blue-500 to-purple-500 rounded-full transition-all duration-1000 ease-out"
-                            style={{ 
-                              width: skillsVisible ? `${skill.level}%` : '0%',
-                              transitionDelay: `${index * 100}ms`
-                            }}
-                          />
-                          <div className="absolute top-0 left-0 h-full w-full bg-gradient-to-r from-transparent via-white/20 to-transparent animate-pulse opacity-50" />
                         </div>
                       </div>
                     );
