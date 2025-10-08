@@ -115,7 +115,7 @@ const Technologies = () => {
           <div className={`text-center mt-16 transform transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`} style={{ animationDelay: '1000ms' }}>
             <div className="bg-slate-900/50 backdrop-blur-sm border border-slate-700 rounded-2xl p-8">
               <h3 className="text-2xl font-bold text-white mb-4">
-                Tecnologiýalar hemişe öňe gidýär
+                Tehnologiýa hemişe öňe gidýär
               </h3>
               <p className="text-slate-300 mb-6 max-w-2xl mx-auto">
                 Iň soňky tehnologiýalary öwrenmek we ulanmak arkaly, müşderiler üçin 
