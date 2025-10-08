@@ -46,7 +46,7 @@ const Services = () => {
               </span>
             </h2>
             <p className="text-slate-300 text-lg max-w-3xl mx-auto mb-8">
-              Sanly önümleriňizi has ösdürmek we ulanyjy tejribesini gowulandyrmak üçin 
+              Sanly tehnologiýalary has ösdürmek we ulanyjy tejribesini gowulandyrmak üçin 
               doly hyzmatlar toplumyny hödürleýärin
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full"></div>
@@ -107,7 +107,7 @@ const Services = () => {
           <div className={`transform transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`} style={{ animationDelay: '600ms' }}>
             <div className="text-center mb-12">
               <h3 className="text-3xl font-bold text-white mb-4">Meniň Iş Prosesim</h3>
-              <p className="text-slate-300 text-lg">Netijeli we şap ýol bilen taslama üçin düzgünli ädimler</p>
+              <p className="text-slate-300 text-lg">Netijeli ýol bilen taslama üçin düzgünli ädimler</p>
             </div>
 
             <div className="grid md:grid-cols-4 gap-6">
@@ -124,13 +124,13 @@ const Services = () => {
                 },
                 { 
                   step: '03',
-                  title: 'Dizaýn we Ösürme',
-                  description: 'Kreatiw çözgütleri döretmek we ösürmek'
+                  title: 'Dizaýn we Ösdürme',
+                  description: 'Kreatiw çözgütleri döretmek we ösdürmek'
                 },
                 { 
                   step: '04',
                   title: 'Synagdan Geçirmek we Gowşurmak',
-                  description: 'Netijäni test edip, mukemmel edip bermek'
+                  description: 'Netijäni test edip, kämil görnüşde bermek'
                 }
               ].map((process, index) => (
                 <div 
@@ -157,13 +157,13 @@ const Services = () => {
             </h3>
             <p className="text-slate-300 mb-6 max-w-2xl mx-auto">
               Özüňiziň sanly önümiňizi indiki derejä çykarmak üçin bilelikde işläliň. 
-              Mugt maslahatlaşma üçin şu gün habarlaşyň!
+              Maslahatlaşma üçin habarlaşyň!
             </p>
             <Button 
               onClick={() => document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })}
               className="bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white border-none rounded-full px-8 py-3 transition-all duration-300 hover:scale-105"
             >
-              Mugt Maslahatlaşma
+              Maslahatlaşma
             </Button>
           </div>
         </div>
