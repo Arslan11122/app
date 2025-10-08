@@ -87,7 +87,7 @@ const Hero = () => {
               { label: 'Taslama', value: '15+' },
               { label: 'Müşderi', value: '3+' },
               { label: 'Ýyl tejribe', value: '2+' },
-              { label: 'Sertifikat', value: '2+' }
+              { label: 'Baýrak', value: '0+' }
             ].map((stat, index) => (
               <div 
                 key={stat.label}
