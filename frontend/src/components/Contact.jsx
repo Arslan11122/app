@@ -49,7 +49,7 @@ const Contact = () => {
     setTimeout(() => {
       toast({
         title: "Habar ugradyldy!",
-        description: "Sizin habarňyz üstünlikli ugradyldy. Gysga wagtyň içinde sizin bilen habarlaşarys.",
+        description: "Sizin habaryňyz üstünlikli ugradyldy. Gysga wagtyň içinde sizin bilen habarlaşarys.",
         duration: 5000,
       });
       
