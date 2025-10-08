@@ -96,7 +96,5 @@ export const designPrinciples = [
 
 export const stats = [
   { label: "Tamamlanan Taslama", value: "10+" },
-  { label: "Kanagatly Müşderi", value: "35+" },
-  { label: "Tejribe Ýyllary", value: "2+" },
-  { label: "Dizaýn Baýraklary", value: "0+" }
+  { label: "Tejribe Ýyllary", value: "2+" }
 ];
