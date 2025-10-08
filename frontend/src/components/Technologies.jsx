@@ -40,7 +40,7 @@ const Technologies = () => {
               </span>
             </h2>
             <p className="text-slate-300 text-lg max-w-3xl mx-auto mb-8">
-              Häzirki zaman dizaýn we ösürme gurallaryny ulanmak arkaly 
+              Häzirki zaman dizaýnlary we ösdürme gurallaryny ulanmak arkaly 
               iň ýokary hilli önümler döredýärin
             </p>
             <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full"></div>
@@ -118,17 +118,9 @@ const Technologies = () => {
                 Tecnologiýalar hemişe öňe gidýär
               </h3>
               <p className="text-slate-300 mb-6 max-w-2xl mx-auto">
-                Iň soňky tehnologiýalary öwrenmek we ulanyp, müşderileriň üçin 
+                Iň soňky tehnologiýalary öwrenmek we ulanmak arkaly, müşderiler üçin 
                 iň gowy çözgütleri hödürlemäge synanyşýaryn.
               </p>
-              <div className="flex justify-center space-x-4">
-                <div className="px-4 py-2 bg-gradient-to-r from-blue-500/20 to-purple-500/20 rounded-full border border-blue-500/30 text-blue-400 text-sm">
-                  Hemişe täzelenýär
-                </div>
-                <div className="px-4 py-2 bg-gradient-to-r from-green-500/20 to-emerald-500/20 rounded-full border border-green-500/30 text-green-400 text-sm">
-                  Öwrenme dowam edýär
-                </div>
-              </div>
             </div>
           </div>
         </div>
