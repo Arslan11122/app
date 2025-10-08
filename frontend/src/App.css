@@ -32,7 +32,3 @@
         transform: rotate(360deg);
     }
 }
-header {
-  position: fixed;
-  top: env(safe-area-inset-top);
-}
