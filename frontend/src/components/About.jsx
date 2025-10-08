@@ -58,7 +58,7 @@ const About = () => {
                 </div>
 
                 <div className="text-sm text-slate-500 italic bg-slate-800/30 p-4 rounded-lg border border-slate-700">
-                  Bu taslama 3321 toparynyň adyndan Arslan Ataýev tarapyndan taýýarlandy
+                  Bu taslama 3321 toparynyň adyndan Arslan Ataýew tarapyndan taýýarlanyldy
                 </div>
               </div>
             </div>
