@@ -44,12 +44,7 @@ const Header = () => {
       isScrolled 
         ? 'bg-slate-900/95 backdrop-blur-md border-b border-slate-800/50' 
         : 'bg-transparent'
-    }`}
-      style={{
-        top: 'env(safe-area-inset-top)',
-        paddingTop: 'env(safe-area-inset-top)',
-      }}
-    >
+    }`}>
       <div className="container mx-auto px-6 py-4">
         <nav className="flex items-center justify-between overflow-hidden">
           {/* Logo */}
