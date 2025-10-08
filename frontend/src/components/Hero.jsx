@@ -107,7 +107,7 @@ const Hero = () => {
               className="bg-gradient-to-r from-blue-500 to-purple-500 hover:from-blue-600 hover:to-purple-600 text-white border-none rounded-full px-8 py-3 text-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25"
             >
               <Code className="mr-2" size={20} />
-              Tehnologiýalarym
+              Tehnologiýalar
             </Button>
             <Button 
               onClick={() => document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })}
