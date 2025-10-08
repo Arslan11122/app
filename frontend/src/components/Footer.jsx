@@ -86,11 +86,6 @@ const Footer = () => {
                 </p>
               </div>
 
-              <div className="flex items-center text-slate-400 text-sm">
-                <span>Mähabet bilen döredildi</span>
-                <Heart className="mx-2 text-red-400 fill-current animate-pulse" size={16} />
-                <span>Türkmenistanda</span>
-              </div>
             </div>
 
             {/* Additional Info */}
