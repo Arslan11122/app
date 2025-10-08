@@ -186,7 +186,7 @@ const Testimonials = () => {
           {/* CTA */}
           <div className={`text-center mt-16 transform transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`} style={{ animationDelay: '800ms' }}>
             <p className="text-slate-300 mb-4">
-              Size-de şeýle täsirli netije gerek?
+              Size-de şeýle täsirli netijeler gerekmi?
             </p>
             <Button 
               onClick={() => document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })}
