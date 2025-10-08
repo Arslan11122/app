@@ -11,8 +11,8 @@ export const personalInfo = {
 };
 
 export const aboutInfo = {
-  description: "Men UI/UX dizaýnynda we frontend döredijiligiginde hünärmen. Ulanyjy tejribesini ösdürmäge we sanly önümleriň täsirli bolmagyna ünsi jemleýärin. Häzirki zaman tehnologiýalary we kreatiw çözgütler arkaly müşderileriň maksatlaryna ýetmegine kömek edýärin.",
-  shortBio: "Sanly dizaýn we frontend tehnologiýalary boýunça 2+ ýyl tejribesi bar. Ulanyjy merkezli çemeleşme we häzirki zaman web standartlary arkaly işleýärin."
+  description: "Men UI/UX dizaýner we frontend dörediji . Ulanyjy tejribesini ösdürmäge we sanly tehnologiýalaryň täsirli bolmagyna ünsi jemleýärin. Häzirki zaman tehnologiýalary we kreatiw çözgütler arkaly müşderileriň maksatlaryna ýetmegine kömek edýärin.",
+  shortBio: "Sanly dizaýn we frontend tehnologiýalary boýunça 2+ ýyl tejribäm bar. Ulanyjy merkezli çemeleşme we häzirki zaman web standartlary arkaly işleýärin."
 };
 
 export const technologies = [
