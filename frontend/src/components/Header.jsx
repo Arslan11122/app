@@ -46,7 +46,7 @@ const Header = () => {
         : 'bg-transparent py-4'
     }`}>
       <div className="container mx-auto px-6 py-4">
-        <nav className="flex items-center justify-between">
+        <nav className="flex items-center justify-between overflow-hidden">
           {/* Logo */}
           <div className="relative">
             <h1 className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
