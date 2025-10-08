@@ -65,7 +65,7 @@ const Hero = () => {
           {/* Greeting */}
           <div className="mb-6">
             <span className="inline-block text-sm font-medium text-blue-400 bg-blue-500/10 px-4 py-2 rounded-full border border-blue-500/20 backdrop-blur-sm">
-              Salam! Men Arslan Ataýev
+              Salam! Men Arslan Ataýew
             </span>
           </div>
 
@@ -84,10 +84,10 @@ const Hero = () => {
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
             {[
-              { label: 'Taslama', value: '50+' },
-              { label: 'Müşderi', value: '35+' },
-              { label: 'Ýyl tejribe', value: '5+' },
-              { label: 'Baýrak', value: '8+' }
+              { label: 'Taslama', value: '15+' },
+              { label: 'Müşderi', value: '3+' },
+              { label: 'Ýyl tejribe', value: '2+' },
+              { label: 'Sertifikat', value: '2+' }
             ].map((stat, index) => (
               <div 
                 key={stat.label}
