@@ -35,14 +35,8 @@
 header {
   position: fixed;
   top: env(safe-area-inset-top);
-  left: 0;
-  right: 0;
-  z-index: 50;
-  padding-top: env(safe-area-inset-top); /* safe area */
-  background-clip: padding-box;
 }
 
 html, body {
-  height: 100%;
   overflow-x: hidden;
 }
