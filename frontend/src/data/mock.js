@@ -1,18 +1,18 @@
 // Mock data for portfolio website in Turkmen language
 
 export const personalInfo = {
-  name: "Arslan Ataýev",
+  name: "Arslan Ataýew",
   title: "UI/UX Dizaýner we Frontend Döredijisi",
-  subtitle: "Häzirki zaman tehnologiýalary arkaly ajaýyp sanly tejribeler döredýärin",
-  email: "arslan.atayev@email.com",
-  phone: "+993 XX XXX XX XX",
+  subtitle: "Häzirki zaman tehnologiýalary arkaly ajaýyp sanly web sahypalar döredýärin",
+  email: "atayewarslan1112@email.com",
+  phone: "+99365605539",
   location: "Aşgabat, Türkmenistan",
-  credits: "Bu taslama 3321 toparynyň adyndan Arslan Ataýev tarapyndan taýýarlandy"
+  credits: "Bu taslama 3321 toparynyň adyndan Arslan Ataýew tarapyndan taýýarlandy"
 };
 
 export const aboutInfo = {
-  description: "Men UI/UX dizaýnynda we frontend döredijiligiinde hünärmen. Ulanyjy tejribesini ösdürmäge we sanly önümleriň täsirli bolmagyna ünsi jemleýärin. Häzirki zaman tehnologiýalary we kreatiw çözgütler arkaly müşderileriň maksatlaryna ýetmäge kömek edýärin.",
-  shortBio: "Sanly dizaýn we frontend tehnologiýalary boýunça 5+ ýyl tejribesi bar. Ulanyjy merkezli çemeleşme we häzirki zaman web standartlary arkaly işleýärin."
+  description: "Men UI/UX dizaýnynda we frontend döredijiligiginde hünärmen. Ulanyjy tejribesini ösdürmäge we sanly önümleriň täsirli bolmagyna ünsi jemleýärin. Häzirki zaman tehnologiýalary we kreatiw çözgütler arkaly müşderileriň maksatlaryna ýetmegine kömek edýärin.",
+  shortBio: "Sanly dizaýn we frontend tehnologiýalary boýunça 2+ ýyl tejribesi bar. Ulanyjy merkezli çemeleşme we häzirki zaman web standartlary arkaly işleýärin."
 };
 
 export const technologies = [
@@ -38,11 +38,11 @@ export const technologies = [
   },
   {
     category: "Animasiýa we Interaksiýa",
-    description: "Özgänç ulanyjy tejribesi üçin",
+    description: "Ulanyjy tejribesi üçin",
     items: [
       { name: "Framer Motion", description: "React üçin animasiýa kitaphanasy", color: "from-violet-500 to-purple-500" },
       { name: "GSAP", description: "Ýokary öndürijilikli animasiýalar", color: "from-yellow-500 to-orange-500" },
-      { name: "Lottie", description: "Vector animasiýalary web üçin", color: "from-pink-500 to-rose-500" },
+      { name: "Lottie", description: "Vector animasiýalary, web üçin", color: "from-pink-500 to-rose-500" },
       { name: "Three.js", description: "3D grafika we WebGL", color: "from-indigo-500 to-purple-500" }
     ]
   }
@@ -66,7 +66,7 @@ export const services = [
   },
   {
     title: "Web Animasiýalary",
-    description: "Özgänç animasiýalar we interaktiw elementler",
+    description: "Animasiýalar we interaktiw elementler",
     icon: "Zap"
   }
 ];
@@ -74,7 +74,7 @@ export const services = [
 export const designPrinciples = [
   {
     title: "Ulanyjy Merkezli Dizaýn",
-    description: "Hemme dizaýn kararlar ulanyjynyň isleglerine esaslanýar. Ulanyjy barlaglaryny geçirip, olaryň hakyky problemlerini çözmäge gönükdirilýär.",
+    description: "Hemme dizaýn kararlar ulanyjynyň isleglerine esaslanýar. Ulanyjy barlaglaryny geçirip, olaryň hakyky meselelerini çözmäge gönükdirilýär.",
     icon: "Users"
   },
   {
@@ -84,7 +84,7 @@ export const designPrinciples = [
   },
   {
     title: "Jogapkär Dizaýn",
-    description: "Ähli enjamlar üçin optimizasiýa. Mobil-ileri çemeleşme arkaly ähli ekranlarda ajaýyp tejribe.",
+    description: "Ähli enjamlar üçin optimizasiýa. Mobil we ileri çemeleşme arkaly ähli ekranlarda ajaýyp tejribe.",
     icon: "Smartphone"
   },
   {
@@ -95,8 +95,8 @@ export const designPrinciples = [
 ];
 
 export const stats = [
-  { label: "Tamamlanan Taslama", value: "50+" },
+  { label: "Tamamlanan Taslama", value: "10+" },
   { label: "Kanagatly Müşderi", value: "35+" },
-  { label: "Tejribe Ýyllary", value: "5+" },
-  { label: "Dizaýn Baýraklary", value: "8+" }
+  { label: "Tejribe Ýyllary", value: "2+" },
+  { label: "Dizaýn Baýraklary", value: "0+" }
 ];
