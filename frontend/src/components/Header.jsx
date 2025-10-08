@@ -50,7 +50,7 @@ const Header = () => {
           {/* Logo */}
           <div className="relative">
             <h1 className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-              Arslan Ataýev
+              Arslan Ataýew 3321
             </h1>
             <div className="absolute -bottom-1 left-0 w-full h-0.5 bg-gradient-to-r from-blue-400 to-purple-400 scale-x-0 hover:scale-x-100 transition-transform duration-300"></div>
           </div>
