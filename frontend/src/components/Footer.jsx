@@ -36,7 +36,7 @@ const Footer = () => {
               </h3>
               <p className="text-slate-300 leading-relaxed">
                 UI/UX dizaýner we frontend döredijisi. Häzirki zaman tehnologiýalary arkaly 
-                ajaýyp sanly tejribeler döredýärin.
+                ajaýyp web sahypalar döredýärin.
               </p>
             </div>
 
@@ -82,7 +82,7 @@ const Footer = () => {
                   {personalInfo.credits}
                 </p>
                 <p>
-                  © {currentYear} {personalInfo.name}. Ähli hukuklar goragly.
+                  © {currentYear} {personalInfo.name}. Ähli hukuklar goralan.
                 </p>
               </div>
 
