@@ -36,7 +36,7 @@ const Portfolio = () => {
 
   const handleProjectClick = (project) => {
     // Mock project detail view
-    alert(`${project.title} - Jikme-jiklige görmek üçin basyň!\n\n${project.details}`);
+    alert(`${project.title} - Jikme-jikligi görmek üçin basyň!\n\n${project.details}`);
   };
 
   return (
@@ -155,7 +155,7 @@ const Portfolio = () => {
                     onClick={() => handleProjectClick(project)}
                     className="w-full bg-gradient-to-r from-slate-700 to-slate-600 hover:from-blue-600 hover:to-purple-600 text-white border-none transition-all duration-300"
                   >
-                    Jikme-jikligine görmek
+                    Jikme-jikligini görmek
                     <ExternalLink size={16} className="ml-2" />
                   </Button>
                 </div>
