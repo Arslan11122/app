@@ -47,7 +47,7 @@ const Footer = () => {
                 {[
                   { href: '#home', label: 'Baş sahypa' },
                   { href: '#about', label: 'Hakynda' },
-                  { href: '#portfolio', label: 'Portfelio' },
+                  { href: '#technologies', label: 'Tehnologiýalar' },
                   { href: '#services', label: 'Hyzmatlar' },
                   { href: '#contact', label: 'Habarlaşmak' }
                 ].map((link) => (

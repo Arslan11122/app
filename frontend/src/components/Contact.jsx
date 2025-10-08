@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter, CheckCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, CheckCircle } from 'lucide-react';
 import { Button } from './ui/button';
 import { Card } from './ui/card';
 import { Input } from './ui/input';
@@ -82,12 +82,6 @@ const Contact = () => {
     }
   ];
 
-  const socialLinks = [
-    { icon: Github, name: 'GitHub', url: '#', username: '@arslanatayev' },
-    { icon: Linkedin, name: 'LinkedIn', url: '#', username: 'Arslan Ataýev' },
-    { icon: Twitter, name: 'Twitter', url: '#', username: '@arslanatayev' }
-  ];
-
   return (
     <section id="contact" ref={sectionRef} className="py-20 bg-slate-900">
       <div className="container mx-auto px-6">
@@ -138,27 +132,8 @@ const Contact = () => {
                   </div>
                 </div>
 
-                {/* Social Links */}
-                <div className={`transform transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`} style={{ animationDelay: '700ms' }}>
-                  <h3 className="text-xl font-bold text-white mb-4">Sosial ulgamlar</h3>
-                  <div className="flex space-x-4">
-                    {socialLinks.map((social, index) => (
-                      <Button
-                        key={social.name}
-                        variant="outline"
-                        size="sm"
-                        className="border-slate-600 bg-slate-800/50 hover:bg-slate-700/50 text-slate-300 hover:text-white rounded-full p-3 transition-all duration-300 hover:scale-110 hover:border-blue-500/50"
-                        onClick={() => alert(`${social.name} sahypasyna geçiş: ${social.username}`)}
-                        title={`${social.name}: ${social.username}`}
-                      >
-                        <social.icon size={20} />
-                      </Button>
-                    ))}
-                  </div>
-                </div>
-
                 {/* Additional Info */}
-                <div className={`bg-slate-800/30 p-6 rounded-xl border border-slate-700 transform transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`} style={{ animationDelay: '900ms' }}>
+                <div className={`bg-slate-800/30 p-6 rounded-xl border border-slate-700 transform transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`} style={{ animationDelay: '700ms' }}>
                   <h4 className="font-semibold text-white mb-2">Jogap wagty</h4>
                   <p className="text-slate-300 text-sm mb-4">
                     Köplenç 24 sagadyň içinde jogap berýärin. Gyssagly soraglar üçin telefon arkaly habarlaşyň.
