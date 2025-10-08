@@ -42,7 +42,7 @@ const Header = () => {
   return (
     <header className={`fixed top-0 w-full z-50 transition-colors duration-500 ${
       isScrolled 
-        ? 'bg-slate-900/95 backdrop-blur-md border-b border-slate-800/50' 
+        ? 'bg-slate-900/95 border-b border-slate-800/50' 
         : 'bg-transparent py-4'
     }`}>
       <div className="container mx-auto px-6 py-4">
