@@ -32,7 +32,7 @@ const About = () => {
 
   return (
     <section id="about" ref={sectionRef} className="py-20 bg-slate-900">
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto max-w-screen-xl px-6">
         <div className="max-w-6xl mx-auto">
           {/* Section Title */}
           <div className={`text-center mb-16 transform transition-all duration-700 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
