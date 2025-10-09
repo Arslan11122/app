@@ -40,7 +40,7 @@ const Header = () => {
   };
 
   return (
-    <header className={`fixed top-0 w-full z-50 transition-colors duration-500 ${
+    <header className={`fixed top-0 w-full z-50 transition-all duration-500 ${
       isScrolled 
         ? 'bg-slate-900/95 backdrop-blur-md border-b border-slate-800/50' 
         : 'bg-transparent'
